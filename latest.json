@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "released": "2026-11-12",
-  "notes_url": "https://github.com/djhitchMNDH/photo-recap-wall/releases/tag/v2.1.1",
-  "download_url": "https://github.com/djhitchMNDH/photo-recap-wall/releases/tag/v2.1.1",
-  "summary": "Consolidate: pack selected frames, moving photos from the next frames into empty cells."
+  "version": "2.2.0",
+  "released": "2026-12-03",
+  "notes_url": "https://github.com/djhitchMNDH/photo-recap-wall/releases/tag/v2.2.0",
+  "download_url": "https://github.com/djhitchMNDH/photo-recap-wall/releases/tag/v2.2.0",
+  "summary": "Three new templates (Three up, Center stage, Six grid) and Order: Shuffle, Smart shuffle and Story arc (Beta)."
 }
